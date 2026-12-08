@@ -486,7 +486,7 @@ namespace DataGridSample
             bool checkNumeric = double.TryParse(FilterText, out res);
             var item = obj as Grade;
 
-            if(item != null && FilterText!.Equals(string.Empty) && !string.IsNullOrEmpty(FilterText))
+            if(item != null && string.IsNullOrEmpty(this.FilterText))
             {
                 return true;
             }
